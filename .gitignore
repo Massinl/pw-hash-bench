@@ -1,0 +1,4 @@
+bench
+*.o
+*.dSYM/
+.DS_Store

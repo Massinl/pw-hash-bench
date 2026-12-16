@@ -1,0 +1,9 @@
+CORRECTITUD: TODOS los resultados paralelos coinciden con el secuencial.
+[PASS] algo=pbkdf2 n=800 iters=500 -> 1 checksum(s) distinto(s)
+[PASS] algo=pbkdf2 n=800 iters=1000 -> 1 checksum(s) distinto(s)
+[PASS] algo=pbkdf2 n=800 iters=2000 -> 1 checksum(s) distinto(s)
+[PASS] algo=pbkdf2 n=800 iters=4000 -> 1 checksum(s) distinto(s)
+[PASS] algo=sha256 n=250000 iters=10000 -> 1 checksum(s) distinto(s)
+[PASS] algo=sha256 n=500000 iters=10000 -> 1 checksum(s) distinto(s)
+[PASS] algo=sha256 n=1000000 iters=10000 -> 1 checksum(s) distinto(s)
+[PASS] algo=sha256 n=2000000 iters=10000 -> 1 checksum(s) distinto(s)
